@@ -2,7 +2,7 @@ Welcome to the Pytwitter wiki!
 
 # Note to Self
 ## Environment
-* OS:Ubuntu 16.04
+* OS:Ubuntu 16.04 LTS
 * MongoDB:3.2.13
 * python:3.6.0
 
